@@ -157,3 +157,9 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}footer nav a{text-decoration:non
 :root[data-theme="dark"] .band::before{display:none}
 :root[data-theme="dark"] .band{border-bottom:0}
 @media(max-width:860px){.bgfx{background-position:80% center}}
+
+/* Official WebNix brand logo */
+.logo{display:flex;align-items:center;justify-content:flex-start;background:transparent;border:0;border-radius:0;padding:0;gap:0;flex:0 0 auto}
+.logo img{display:block;width:208px;height:auto;max-height:54px;object-fit:contain}
+footer .logo img{width:208px;max-height:54px}
+@media(max-width:700px){.logo img{width:168px;max-height:46px}footer .logo img{width:180px}}
