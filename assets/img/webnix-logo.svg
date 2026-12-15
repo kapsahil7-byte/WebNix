@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
+<title id="title">WebNix — Building Your Digital Future</title>
+<defs><linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00F5D4"/><stop offset="1" stop-color="#00B8D9"/></linearGradient><linearGradient id="white" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#AEBBCB"/></linearGradient></defs>
+<rect x="12" y="12" width="276" height="276" rx="54" fill="#06101F" stroke="#00DCCB" stroke-width="9"/>
+<path d="M62 91 L112 211 L151 133 L191 211 L239 91" fill="none" stroke="url(#white)" stroke-width="29" stroke-linecap="square" stroke-linejoin="bevel"/>
+<path d="M145 133 L191 211 L239 91" fill="none" stroke="url(#cyan)" stroke-width="29" stroke-linecap="square" stroke-linejoin="bevel"/>
+<text x="350" y="204" font-family="Arial, Helvetica, sans-serif" font-size="174" font-weight="800" letter-spacing="-8"><tspan fill="#F5F7FC">Web</tspan><tspan fill="#00DCCB">Nix</tspan></text>
+</svg>
